@@ -1,17 +1,17 @@
 {
   "files": {
     "main.css": "/static/css/main.cf03a7d3.css",
-    "main.js": "/static/js/main.fbc8ff1b.js",
+    "main.js": "/static/js/main.adab5e09.js",
     "static/js/488.eb428d2b.chunk.js": "/static/js/488.eb428d2b.chunk.js",
     "static/media/micheledefalco.jpeg": "/static/media/micheledefalco.3fb6c62b32acc3c666d8.jpeg",
     "static/media/packagist.svg": "/static/media/packagist.072f0fbeb7feb5f39ee1993a232753b8.svg",
     "index.html": "/index.html",
     "main.cf03a7d3.css.map": "/static/css/main.cf03a7d3.css.map",
-    "main.fbc8ff1b.js.map": "/static/js/main.fbc8ff1b.js.map",
+    "main.adab5e09.js.map": "/static/js/main.adab5e09.js.map",
     "488.eb428d2b.chunk.js.map": "/static/js/488.eb428d2b.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.cf03a7d3.css",
-    "static/js/main.fbc8ff1b.js"
+    "static/js/main.adab5e09.js"
   ]
 }
